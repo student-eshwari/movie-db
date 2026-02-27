@@ -1,0 +1,66 @@
+.movie-row {
+  margin-top: -20px;
+  padding: 0 0 20px 0;
+  position: relative;
+  z-index: 3;
+}
+
+.row-title {
+  color: #e5e5e5;
+  font-size: 20px;
+  font-weight: 700;
+  padding: 0 48px;
+  margin: 0 0 10px 0;
+}
+
+.row-container {
+  position: relative;
+}
+
+.row-posters {
+  display: flex;
+  gap: 8px;
+  overflow-x: scroll;
+  scroll-behavior: smooth;
+  padding: 10px 48px 20px 48px;
+  -ms-overflow-style: none;
+  scrollbar-width: none;
+}
+
+.row-posters::-webkit-scrollbar {
+  display: none;
+}
+
+.scroll-btn {
+  position: absolute;
+  top: 50%;
+  transform: translateY(-50%);
+  z-index: 10;
+  background: rgba(20, 20, 20, 0.7);
+  border: none;
+  color: #fff;
+  width: 44px;
+  height: 100%;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  opacity: 0;
+  transition: opacity 0.3s;
+}
+
+.row-container:hover .scroll-btn {
+  opacity: 1;
+}
+
+.scroll-left {
+  left: 0;
+}
+
+.scroll-right {
+  right: 0;
+}
+
+.scroll-btn:hover {
+  background: rgba(20, 20, 20, 0.9);
+}

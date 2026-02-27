@@ -1,0 +1,139 @@
+.modal-backdrop {
+  position: fixed;
+  inset: 0;
+  z-index: 2000;
+  background: rgba(0, 0, 0, 0.7);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  animation: fadeIn 0.2s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; }
+  to { opacity: 1; }
+}
+
+.modal-content {
+  background: #181818;
+  border-radius: 8px;
+  width: 90%;
+  max-width: 850px;
+  max-height: 90vh;
+  overflow-y: auto;
+  position: relative;
+  box-shadow: 0 16px 60px rgba(0,0,0,0.8);
+}
+
+.modal-close {
+  position: absolute;
+  top: 12px;
+  right: 12px;
+  z-index: 10;
+  background: rgba(24,24,24,0.8);
+  border: none;
+  border-radius: 50%;
+  width: 36px;
+  height: 36px;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+}
+
+.modal-hero {
+  height: 400px;
+  background-size: cover;
+  background-position: center;
+  position: relative;
+  display: flex;
+  align-items: flex-end;
+}
+
+.modal-hero-overlay {
+  position: absolute;
+  inset: 0;
+  background: linear-gradient(transparent 30%, #181818 100%);
+}
+
+.modal-hero-info {
+  position: relative;
+  z-index: 2;
+  padding: 24px 36px;
+}
+
+.modal-hero-info h2 {
+  color: #fff;
+  font-size: 32px;
+  margin: 0 0 16px 0;
+}
+
+.modal-details {
+  display: flex;
+  gap: 32px;
+  padding: 20px 36px 36px;
+}
+
+.modal-main {
+  flex: 2;
+}
+
+.modal-sidebar {
+  flex: 1;
+}
+
+.modal-meta-row {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+  margin-bottom: 16px;
+  flex-wrap: wrap;
+}
+
+.meta-rating {
+  color: #46d369;
+  font-weight: 700;
+}
+
+.meta-year,
+.meta-runtime {
+  color: #aaa;
+}
+
+.meta-rated {
+  border: 1px solid #666;
+  padding: 0 6px;
+  font-size: 12px;
+  color: #aaa;
+  border-radius: 3px;
+}
+
+.modal-plot {
+  color: #d2d2d2;
+  font-size: 15px;
+  line-height: 1.6;
+}
+
+.modal-sidebar p {
+  color: #999;
+  font-size: 14px;
+  margin: 0 0 8px 0;
+}
+
+.meta-label {
+  color: #777;
+}
+
+.modal-buttons .btn-play {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  padding: 8px 24px;
+  background: #fff;
+  color: #000;
+  border: none;
+  border-radius: 4px;
+  font-size: 15px;
+  font-weight: 700;
+  cursor: pointer;
+}
